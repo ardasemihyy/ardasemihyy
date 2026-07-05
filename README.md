@@ -1,12 +1,7 @@
-# Merhaba, ben Arda Semih 👋
+# Hi, I'm Arda Semih 👋
 
-Yazılım geliştirmeyle uğraşan, kendi projelerini yapan bir geliştiriciyim.
+I'm a software developer building my own personal projects.
 
-- 🔭 Şu an genel amaçlı yazılım projeleri ve mobil uygulama/oyun fikirleri üzerinde çalışıyorum.
-- 🌱 Yeni araçlar ve teknolojiler denemeyi seviyorum.
-- 📫 Bana ulaşmak için bir repo üzerinden issue açabilirsiniz.
-
-## Projelerim
-
-- [2048-game](https://github.com/ardasemihyy/2048-game) — klasik 2048 oyununun bir klonu
-- [memet-kebab](https://github.com/ardasemihyy/memet-kebab) — çok dilli restoran tanıtım sitesi
+- 🔭 Currently working on general-purpose software projects and exploring mobile app/game ideas.
+- 🌱 I enjoy learning new tools and technologies.
+- 📫 Feel free to reach out by opening an issue on one of my repos.
